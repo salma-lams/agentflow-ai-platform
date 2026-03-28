@@ -1,0 +1,15 @@
+{
+    "keep": {
+        "days": true,
+        "amount": 14
+    },
+    "auditLog": "C:\\Users\\inmys\\Downloads\\agentflow\\backend\\logs\\backend\\.51316b28323c24d130adcde9eecc8a07cae4bec6-audit.json",
+    "files": [
+        {
+            "date": 1774455996157,
+            "name": "C:\\Users\\inmys\\Downloads\\agentflow\\backend\\logs\\backend\\application-2026-03-25.log",
+            "hash": "31b426ec7bd6f1a796f76dc3aef3ad851d48e08f88ee38b879726cba0fb58ee7"
+        }
+    ],
+    "hashType": "sha256"
+}
